@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>السيرة الذاتية - Haidy Mohammed Zakaria Taha</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: "Cairo", Arial, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa 0%, #fffde4 100%);
+      margin: 0;
+      padding: 0;
+      color: #212121;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+      padding: 32px;
+    }
+    h1 {
+      color: #00897b;
+      text-align: center;
+      margin-bottom: 6px;
+      font-size: 2.5em;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    h2 {
+      margin-top: 28px;
+      color: #039be5;
+      border-bottom: 2px solid #80deea;
+      padding-bottom: 3px;
+      font-size: 1.5em;
+      font-weight: 600;
+    }
+    h3 {
+      color: #6d4c41;
+      font-size: 1.1em;
+      margin-top: 1.2em;
+      margin-bottom: 0.6em;
+      font-weight: 600;
+    }
+    .info, .section {
+      margin-bottom: 16px;
+    }
+    .info {
+      font-size: 1.1em;
+      background: #e1f5fe;
+      border-radius: 10px;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .info div {
+      min-width: 220px;
+      margin-bottom: 6px;
+    }
+    a.phone {
+      color: #388e3c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a.phone:hover {
+      text-decoration: underline;
+      color: #00695c;
+    }
+    ul, ol {
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 6px;
+      line-height: 1.6;
+    }
+    .publications-list {
+      max-height: 230px;
+      overflow-y: auto;
+      background: #f1f8e9;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 12px;
+      font-size: 0.98em;
+    }
+    @media (max-width: 700px) {
+      .container {
+        padding: 12px;
+      }
+      .info {
+        flex-direction: column;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 2em;
+      }
+      h2 {
+        font-size: 1.13em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>السيرة الذاتية</h1>
+    <div class="info">
+      <div><strong>الاسم:</strong> Haidy Mohammed Zakaria Taha</div>
+      <div><strong>العنوان:</strong> Quesna, Menoufia, Egypt</div>
+      <div><strong>البريد الإلكتروني:</strong> <a href="mailto:drhaydi2000@gmail.com">drhaydi2000@Gmail.com</a></div>
+      <div>
+        <strong>الهاتف المحمول:</strong> 
+        <a class="phone" href="https://wa.me/201005768306" target="_blank">+2 100-5768-306 (واتساب)</a>
+      </div>
+      <div>
+        <strong>هاتف المنزل:</strong> 
+        <a class="phone" href="tel:+20482553349">+2 48-2553-349</a>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Education</h2>
+      <ul>
+        <li>Bachelor degree of Medicine and Surgery, Menoufia faculty of medicine, Menoufia University 2007.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Academic Qualification</h2>
+      <ul>
+        <li>Doctorate degree of pediatric hepatology, National Liver Institute, Menoufia University, November 2018.</li>
+        <li>Master degree of pediatric hepatology, National Liver Institute, Menoufia University, November 2012.</li>
+        <li>Master of Quality Management, Arab Academy for Science and Technology (February, 2025).</li>
+        <li>Master of Business administration, Arab Academy for Science and Technology (February, 2025).</li>
+        <li>Diploma of Healthcare Governance and institutional excellence, ESQUA (2025).</li>
+        <li>Diploma of Artificial intelligence , ESQUA (Ongoing).</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Grants</h2>
+      <ul>
+        <li>Scientists for Next Generation (SNG) Grant from academy of scientific research and technology for master degree in pediatric, in national liver institute, Egypt, in March 2009.</li>
+        <li>Harvard Medical School Postgraduate Medical Education, Egypt Training to Teachers program (TOT), 6-Months Certificate Program (2022), Batch B.</li>
+        <li>Grant from MARS international research company, Italy, for studying clinical research diploma since October 2023 (ongoing)</li>
+        <li>Grant from ministry of Health and population for studying pediatric course at Sydney children hospital, Australia (from September 2023 to June 2024).</li>
+        <li>Women lead program in the Governorate, National Training Academy, 2024.</li>
+        <li>Basics of Artificial intelligence, IBM corporate.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Clinical Work Experience</h2>
+      <ul>
+        <li>Resident pediatric hepatology at national liver institute, Menoufia, Egypt, from 1/3/2009 to 1/1/2012.</li>
+        <li>Resident neonatolgy in Berkt-Elsba general hospital from 1/1/2012 to 1/9/2014.</li>
+        <li>Specialist of neonatolgy and pediatric hepatology in Quesna central hospital from 1/9/2014 to 27/6/2016.</li>
+        <li>Specialist of neonatolgy and pediatric hepatology in Berkt-Elsba general hospital from 27/6/2016 to 1/5/2022.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Managerial Work Experience</h2>
+      <ul>
+        <li>Clinical research demonstrator at Menoufia directorate of health affairs from 1/5/2022 to 9/9/2022.</li>
+        <li>Head of Clinical research Department, Menoufia directorate of health affairs since 10/9/2022 up till now.</li>
+        <li>Neonatal and Pediatric emergency manager at Menoufia directorate of health affairs since 1/9/2024 up till now.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Training Activities</h2>
+      <ul>
+        <li>Instructor at the Arab Academy for Science, Technology and Maritime transport.</li>
+        <li>Certified Pediatric trainer at the Egyptian Fellowship program since 6/12/2021.</li>
+        <li>Clinical research trainer at Menoufia Directorate of Health Affaires and Sendion training center since 1/12/2021.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Research Experience</h2>
+      <ul>
+        <li>Worked for 3 years as a researcher at national liver institute, Egypt.</li>
+        <li>Worked for 2.5 years as a researcher at academy of scientific research and technology, Egypt.</li>
+        <li>Worked for 4 years as a researcher at Dr. Yassin Abdel Ghaffar Charity Center for Liver Disease and Research, Egypt.</li>
+        <li>10 years’ experience in statistical analysis for medical studies.</li>
+        <li>Auditing in World Health Organization regulated research projects.</li>
+        <li>Cooperation in national and international research projects.</li>
+        <li>Editorial board member of global journal of gastroentrology and hepatology.</li>
+        <li>Reviewer at ADRRI journal.</li>
+        <li>Reviewer at journal of clinical and experimental hepatology.</li>
+        <li>Reviewer at Egyptian liver journal.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Publications</h2>
+      <div class="publications-list">
+        <ol>
+          <li>Mohammed A Khedr, Behairy E Behairy, Mohsen E Hussein, Ayman M Marei, Salma A Nage, Haidy M. Zakaria (2015): Monocyte-derived dendritic cells in children with chronic hepatitis C: correlation with interferon and ribavirin therapy. Eur J Gastroenterol Hepatol 27, 1170-4.</li>
+          <li>Behairy E Behairy, Hatem A Konsowa, Haidy M. Zakaria, Osama H Abd-Elsalam and Mostafa M Sira (2015). Infection after Pediatric Living Related Liver Transplantation: Timing, Types and Risk Factors. Int J Transplant Res Med 1, 3.</li>
+          <li>Behairy E. Behairy, Hanaa A. El-Araby, Hasan H. Abd El kader, Nermin A. Ehsan, Menan E. Salem, Haidy M. Zakaria, Mohammed A. Khedr (2016). Assessment of intrahepatic regulatory T cells in children with autoimmune hepatitis. Annals of hepatology 15 (5): 673-681.</li>
+          <li>Behairy Elsayed, Hanaa El-Araby, Nermin Adawy, Mohammed Khedr, Mona Hassona, Naglaa Elnady, Haidy M. Zakaria (2017). Elevated cystatin C: is it a reflection for kidney or liver impairment in hepatic children?. Clin Exp HEPATOL; 3: 1–5.</li>
+          <li>Behairy E. Behairy, Nermine Ehsan, Magdy Anwer, Alif Allam, Ibramem El-Henawy, Nesreen Abdel Hameed, Haidy M. Zakaria (2017). Expression of intrahepatic CD3, CD4, and CD8 T cells in biliary atresia. Clin Exp HEPATOL2017; 4: 1–6</li>
+          <li>Mohammed A. Khedr, Nermin M Adawy, Hosam Eldin M Basiouny Haidy M. Zakaria and Ahmed Sh. Elharoun (2017): Serum TNF Alpha as a Non-Invasive Marker for Diagnosing Biliary Atresia. Global Journal of Gastroenterology & Hepatology 5, 1-6.</li>
+          <li>Nermin M Adawy, Hanaa El-Araby, Alif Allam, Soha Elshenawy, Mohammed Khedr, Yasmine Ibrahim, Haidy M. Zakaria (2018) .Serum level of interleukin-13 receptor alpha 2 in infants with biliary atresia - is it of value? .Clin Exp Hepatol. 4(2):91-96.</li>
+          <li>Alif A. Allam, Sara M. Eltaras, Mohsen H. Hussin,El-Sayed I. Salama, Olfat M. Hendy, Maha M. Allam, and Haidy M. Zakaria (2018). Diagnosis of spontaneous bacterial peritonitis in children using leukocyte esterase reagent strips and granulocyte elastase immunoassay. Clin Exp Hepatol. 4(4): 247–252.</li>
+          <li>Haidy M. Zakaria, Tahany A Salem , Hanaa El-Araby, Rawan M Salama, Doaa Y Elbadry , Ahmed A Sira, Ali MA, Menan Salem, Basama M Abd-Alaaty , Shaimaa S Goda, Sara M Eltaras, Ola F Khalil, Saha S Abou-Zeinah, Mostafa M Sira (2018). Steroid therapy in children with fulminant hepatitis A. J Viral Hepat. 25(7):853-859.</li>
+          <li>Mohammed A. Khedr, Hanaa A. El-Araby, Hatem A. Konsowa, Samia S. Sokar, Mohammed F. Mahmoud, Nermin M. Adawy, Haidy M. Zakaria (2019).Glutathione peroxidase and malondialdehyde in children with chronic hepatitis C. Clin Exp Hepatol. 5(1): 81–87.</li>
+          <li>Alif Allam, Mohammed El-Guindi, Hatem Konsowa, Dina El Azab, Maha Allam, Tahany Salem, Haidy M. Zakaria (2019). Expression of vascular endothelial growth factor A in liver tissues of infants with biliary atresia. Clin Exp Hepatol. 5(4):308-316.</li>
+          <li>Sahar S. Abo-Zeinah, Behairy E Behairy, Mohsen H Hussein, Mohammad A Khedr, Dina SEl Azab, Nermin M Adawy, Haidy M.Zakaria (2020). Histopathological expression of Yes-associated protein in neonatal cholestasis. Clin Res Hepatol Gastroenterol. 44(2):189-194.</li>
+          <li>Behairy E Behairy, Magdy A Saber, Rasha E Hassan, Samira A Abd-Elaziz, Haidy M. Zakaria and Gihan A Sobhy (2020). “Role of Ursodeoxycholic Acid in Lowering Indirect Hyperbilirubinemia in Neonates Under Phototherapy". Acta Scientific Gastrointestinal Disorders 3(10):7-11.</li>
+          <li>Mohammed A Khedr, Mohamed A El-Guindi, Nermin M Adawy, Doha M Taie, Haidy M. Zakaria, Basma M Abd-Elaati (2021). Hepatic expression of glucocorticoid receptors and 11 beta-hydroxysteroid dehydrogenase type 1 in AIH in pediatric. Japanese J Gastroenterol Res. 1(9): 1043.</li>
+          <li>Gihan A Sobhy, Hazem M. Zakaria, Haidy M. Zakaria (2021). Graft rejection after pediatric living related liver transplantation. Japanese J Gastroenterol Res. 1(4): 1019.</li>
+          <li>Hanaa A El-Araby, Gihan A Sobhy, Suhaib A Naeem, Aly F Alsayed, Haidy M. Zakaria & Mohammed A Khedr (2022). The regenerative effect of stem cells on acetaminophen-induced hepatotoxicity in male albino rats. Egypt Liver Journal 12, 44.</li>
+          <li>Tawhida Y Abdel-Ghaffar, Haidy M. Zakaria, Eman M Elsayed, Sondos Magdy, Suzan El Naghi, Suhaib A Naeem, Mahmoud Y Hasan, Rabab Q khallaf (2022). COVID-19 induced multisystem inflammatory syndrome in a child with Wilson disease "a case report". Egypt Liver Journal 12,51</li>
+          <li>Tawhida Yassin Abdel-Ghaffar, Haidy M. Zakaria, Suzan El Naghi1, Solaf M Elsayed, Alaa Haseeb, Gihan Ahmed Sobhy (2023). Extra-hepatic portal vein thrombosis in children:single center experience. Clin Exp HEPATOL; 9, 1.</li>
+          <li>Islam Mohamed El-Desoky; Haidy M. Zakaria (2023). Effect of Different Doses of Intavenous Magnesium Sulphate in Succinylcholine Induced Fasciculations, Myalgias and Hyperkalemia. Ann Anesth Pain Med. 6(1): 1033.</li>
+          <li>El Gendy FM, Omar TA, Abdelmageed FA, Zakaria HM, Aziz AAA (2023). Is Angiopiotin-2 Useful inEvaluation of Pediatric Patients with Sepsis? Ann Pediatr.; 6(1): 1120.</li>
+          <li>Shadi Khattab, Asmaa Sami, Mohammed Khaled, Zakaria HM. (2023) Infective Endocarditis in a Young Age Pregnant Woman. Int Clinc Med Case Rep Jour.;2(13):1-6.</li>
+          <li>Asem Mohammed Zakaria, Yahia A Amin, Haydi M. Zakaria, Foad Farrag, Liana Fericean, Ioan Banatean-Dunea, Mohamed Abdo, Ahmed Hafez, Ragab Hassan Mohamed (2024). Impact of grazing around industrial areas on milk heavy metals contamination and reproductive ovarian hormones of she-camel with assessment of some technological processes on reduction of toxic residue concentrations. BMC Vet Res. 31;20(1):34.</li>
+          <li>Mohamed A. S. El-Guindi, Haidy M. Zakaria, Doha M. Taie, Mohammed A. Khedr, Nermin M. Adawy, Basma M. Abd-Elaati (2024). Glucocorticoid receptors: The key of the response to steroid therapy in autoimmune hepatitis. Clinical and Experimental Hepatology. 10(2):111-119.</li>
+          <li>Ahmed Hasaballah, Ahmed Ezzat, Haidy M. Zakaria, Mai Mamdouh (2024). Case Report: Giant extrasynovial Osteochondroma In The Infra-patellar Fat Pad of knee. Universal Library of Medical and Health Sciences. 2 (3): 1-4.</li>
+          <li>Mansour S, Ismail W, Zakaria HM. Dihydroxyadenine crystalline nephropathy: an under-recognized cause of rapidly progressive renal failure. A Nephrology picture. J Nephrol. Published online December 19, 2024.</li>
+          <li>Khedr, M.A., Behairy, B.E., Basiouny, Zakaria HM. et al. Clinical and molecular study of Egyptian pediatric patients with Crigler-Najjar syndrome. Egypt Liver Journal 15, 26 (2025).</li>
+        </ol>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Achieved Training Courses</h2>
+      <ul>
+        <li>Lead auditor occupational health and safety ISO 45001 (IRCA).</li>
+        <li>Clinical governance, PFA, Magnificent training</li>
+        <li>Basic and advanced statistics</li>
+        <li>Making Statistics Using SPSS Software</li>
+        <li>Good clinical practice, NIDA clinical trials network</li>
+        <li>Effective Academic writing, Nature research academies, EKB</li>
+        <li>Clinical research methodology, Nature research academies, EKB</li>
+        <li>Working Smarter: Using Technology to your Advantage</li>
+        <li>Creating a Dynamite Job Portfolio and Mastering The Interview</li>
+        <li>Database Using Microsoft Access Software</li>
+        <li>Management Using Microsoft Project Software</li>
+        <li>Motivation Training: Motivate Your Workforce</li>
+        <li>Time Management: Get Organized for Peak Performance</li>
+        <li>Project Management Fundamental</li>
+        <li>Therapeutic nutrition, Edmore University, USA, 2018.</li>
+        <li>Data collection tools</li>
+        <li>Research Ethics</li>
+        <li>Writing Reports & Proposals</li>
+        <li>International Publishing of Research</li>
+        <li>Advanced Writing Skills</li>
+        <li>Critical appraisal</li>
+        <li>How to compete for a research fund</li>
+        <li>Basic life support</li>
+        <li>Advanced life support</li>
+        <li>Pediatric Nephology course</li>
+        <li>Mechanical ventilation</li>
+        <li>Oxygen therapy</li>
+        <li>Pediatric workshops</li>
+        <li>TOEFL</li>
+        <li>ICDL</li>
+        <li>Stem Cell Technology</li>
+        <li>Proteomics</li>
+        <li>Nanoscience</li>
+        <li>Instruments</li>
+        <li>Lab Safety</li>
+        <li>Writing SOPs</li>
+        <li>Safety at Workplace</li>
+        <li>Intellectual Property</li>
+        <li>Communication Skills</li>
+        <li>Stress Management</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
